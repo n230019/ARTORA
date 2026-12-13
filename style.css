@@ -8,12 +8,21 @@
 .home-img{
     width:300px;
     height:300px;
+    display:flex;
+    margin:0 auto;
     border:none;
     border-radius:50%;
+    object-fit:cover;
+}
+.home-img:hover{
+    box-shadow:3px 3px 20px grey;
 }
 .welcome{
     color:red;
     font-size:20px;
+}
+.welcome:hover{
+    text-shadow:3px 3px 20px grey;
 }
 .description{
     font-family:'Times New Roman', Times, serif;
@@ -34,6 +43,9 @@
 }
 .about-heading{
     text-align:center;
+}
+.about-heading:hover{
+    text-shadow: 3px 3px 20px grey;
 }
 .section-subtitle{
     font-size:30px;
