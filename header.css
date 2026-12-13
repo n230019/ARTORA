@@ -1,7 +1,10 @@
 .head{
     background-color:antiquewhite;
     border-radius: 2px;
-    
+    position:fixed;
+    left:0;
+    right:0;
+    top:0;
     
 }
 .header{
@@ -33,6 +36,9 @@
     border:none;
     background-color:antiquewhite;
 }
+.wishlist:hover{
+    box-shadow: grey;
+}
 .img{
     height:20px;
     width:30px;
@@ -48,4 +54,8 @@
     align-items:center;
     text-decoration: none;
     justify-content: space-betweenc;
+}
+.link:hover{
+    text-shadow:3px 3px 10px grey;
+    transition: background-color 0.15s;
 }
