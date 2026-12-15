@@ -153,3 +153,11 @@ p{
 .footer-img:hover{
     box-shadow:3px 3px 10px grey;
 }
+#musicButton {
+    background: #263D35;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}

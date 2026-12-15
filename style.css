@@ -91,11 +91,68 @@
 .footer-img:hover{
     box-shadow:3px 3px 10px grey;
 }
-.promo-video{
-    width:200px;
-    
+.media-section {
+    text-align: center;
+    padding: 50px 20px;
+    background: #F7F0E6;
 }
-.promo{
-    width:200px;
+
+.media-section h2 {
+    color: #263D35;
+    font-family: 'Playfair Display', serif;
+}
+
+.media-section video {
+    width: 85%;
+    max-width: 850px;
+    border-radius: 15px;
+    display: block;
+    margin: 25px auto;
+}
+
+.media-section audio {
+    display: block;
+    margin: 20px auto;
+    max-width: 100%;
+}
+
+#musicButton {
+    background: #263D35;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+.youtube-section {
+    text-align:center;
+    align-items: center;
+}
+.youtube-section iframe {
     height:200px;
+}
+@media(max-width:500px){
+    .youtube-section iframe{
+        width:100%;
+        height:230px;
+    }
+}
+#visitorButton {
+    background-color: #263D35;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+#visitorButton:hover {
+    background-color: #A66B55;
+}
+
+#visitorMessage {
+    color: #263D35;
+    font-size: 18px;
+    margin-top: 10px;
 }

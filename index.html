@@ -8,6 +8,15 @@
         <link rel="stylesheet" href="header.css">
         <link rel="stylesheet" href="body.css">
         <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+
+        <link rel="preconnect"
+        href="https://fonts.gstatic.com" crossorigin>
+
+        <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@400;500;600&display=swap"
+        rel="stylesheet">
+        <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
     </head>
     <body class="body">
         <header class="head">
@@ -35,7 +44,7 @@
         <main>
             <section id="home" class="home">
                 <div class="content">
-                    <p class="welcome" id="greeting">Welcome to ARTORA</p>
+                    <p class="welcome" id="welcomeBtn">Welcome to ARTORA</p>
                     <h1>Art That speaks <span>without words.</span></h1>
                     <p class="description">
                         Discover beautiful paintings that bring life,
@@ -50,6 +59,39 @@
                 <div>
                     <img class="home-img" src="images/logo.jpeg">
                 </div>
+
+            </section>
+            <button id="visitorButton">Personalize Your Visit</button>
+            <p id="visitorMessage"></p>
+            <section class="media-section" id="experience">
+                <h2>Experience The Art of ARTORA</h2>
+                <p>Every brushstroke tells a beautiful story.</p>           
+                <video controls poster="video/artora.mp4">
+                    <source src="video/artora.mp4" type="video/mp4">
+                    your browser does not support video.
+                </video>
+                <!-- Music Player-->
+                 <h3>Enjoy Our Artistic Music</h3>
+                 <audio id="backgroundMusic" controls loop>
+                    <source src="audio/audio.mp4" type="audio/mpeg">
+                    Your browser does not support audio.
+                 </audio>
+                 <button id="musicButton">
+                    <i class="fa-solid fa-music"></i>
+                    Turn Music On
+                 </button>
+            </section>
+            <section class="youtube-section">
+
+                <h2>Explore the World of Painting</h2>
+
+                <iframe src="https://www.youtube.com/embed/E4zX3X4ikuc"
+                    title="Acrylic painting time lapse"
+                    loading="lazy"
+                    allowfullscreen>
+                </iframe>
+                <iframe src="https://www.youtube.com/embed/8v6ACfnpXxE" title="ARTORA painting gallery" loading="lazy">
+                </iframe>
 
             </section>
             <section id="about" class="about">
@@ -85,12 +127,12 @@
             </div>
             </section>
             <section>
-                <h2>Experience The Art of ARTORA</h2>
+                <!--h2>Experience The Art of ARTORA</h2>
                 <div class="promo-video">                
                     <video control class=".promo">
                         <source src="video/artora.mp4" type="video/mp4">
                     </video>
-                </div>    
+                </div-->   
             </section>
             <section id="contact" class="contact">
                 <div class="contact-content">
@@ -116,9 +158,10 @@
                 <img src="images/whatsapp.png" class="footer-img"></a>
                 <p># 2026 all issues are reserved @copyright.</p>
             </footer>
-            <script src="script.js"></script>
+            
         </main>
-
+        <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+        <script src="script.js" defer></script>
     </body>
 </html>
 
