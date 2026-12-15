@@ -82,6 +82,7 @@
 .footer{
     text-align:center;
     margin-top:30px;
+    border-radius:60%;
 }
 .footer-img{
     width:40px;
@@ -89,4 +90,12 @@
 }
 .footer-img:hover{
     box-shadow:3px 3px 10px grey;
+}
+.promo-video{
+    width:200px;
+    
+}
+.promo{
+    width:200px;
+    height:200px;
 }
