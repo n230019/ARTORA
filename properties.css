@@ -3,11 +3,27 @@
     flex-direction:row;
     align-items:center;
     justify-content:space-between;
-    background-color:antiquewhite;
+    background-color:#F7F0E6;
     position:fixed;
     left: 0;
     right:0;
     top:0;
+}
+.artora-logo{
+    display:flex;
+    cursor:pointer; 
+}
+.artora{
+    width:80px;
+    height:80px;
+    background-color:#F7F0E6;
+    border-radius:70%;
+    cursor:pointer; 
+}
+.logo{
+    color:black;
+    
+
 }
 
 .g-search{
@@ -20,16 +36,27 @@
     height:25px;
     width:250px;
 }
-.search{
-    
+.search{  
     height:20px;
+    cursor:pointer; 
 }
 .search-btn{
     width:5px;
+    height:31px;
     align-items:center;
     justify-content:center;
     padding-right:30px;
     background-color:white;
+    cursor:pointer;
+}
+.trans{
+    visibility: hidden;
+    opacity:0;
+}
+.search-container:hover .trans{
+    visibility:visible;
+    transition: visibility 0.15s;
+    opacity:1;
 }
 .nav-btn{
     display:flex;
@@ -40,7 +67,8 @@
     height:30px;
     width:60px;
     border:none;
-    background-color:antiquewhite;
+    background-color:#F7F0E6;
+    cursor:pointer; 
 }
 .img{
     height:20px;
@@ -50,7 +78,8 @@
 }
 .cart{
     border:none;
-    background-color:antiquewhite
+    background-color:#F7F0E6;
+    cursor:pointer; 
 }
 .images{
     display:grid;
@@ -62,7 +91,9 @@
     line-height:normal;
     margin-top:10px;
     margin-left:10px;
-    
+    height:350px;
+    padding-left:5px;
+    cursor:pointer; 
 }
 .div1:hover{
     box-shadow: 3px 3px 10px black;
@@ -74,11 +105,22 @@ p{
     margin:5px 0;
     padding:0;
     line-height:1.2;
-    padding-right:30px;
+
+}
+.add{
+    padding-left:3px;
+    padding-right:3px;
+    border-radius:5px;
+    color:darkred;
+    align-items:center;
+}
+.add:hover{
+    background-color:white;
+    box-shadow:3px 3px 10px grey;
 }
 .img1{
     height:200px;
-    width:300px;
+    width:100%;
 
 }
 .img1:hover{
@@ -102,5 +144,12 @@ p{
 }
 .footer{
     text-align:center;
-    margin-top:30px;
+    margin-top:100px;
+}
+.footer-img{
+    width:40px;
+    background-color:#F7F0E6;
+}
+.footer-img:hover{
+    box-shadow:3px 3px 10px grey;
 }

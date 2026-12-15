@@ -1,5 +1,5 @@
 .head{
-    background-color:antiquewhite;
+    background-color:#F7F0E6;
     border-radius: 2px;
     position:fixed;
     left:0;
@@ -14,8 +14,19 @@
     justify-content:space-between;
     
 }
+.artora-logo{
+    display:flex;
+    
+}
+.artora{
+    width:70px;
+    height:70px;
+    background-color:#F7F0E6;
+    border-radius:50%;
+}
 .logo{
     color:black;
+    
 
 }
 .nav-tools{
@@ -33,7 +44,7 @@
     height:30px;
     width:60px;
     border:none;
-    background-color:antiquewhite;
+    background-color:#F7F0E6;
 }
 .wishlist:hover{
     box-shadow: grey;
@@ -46,7 +57,7 @@
 }
 .cart{
     border:none;
-    background-color:antiquewhite;
+    background-color:#F7F0E6;
 }
 .link{
     color:black;
