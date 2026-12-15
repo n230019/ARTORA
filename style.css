@@ -59,6 +59,9 @@
     justify-content: center;
     gap:20px;
 }
+.pad{
+    margin-bottom:20px;
+}
 .why-choose , .how-it-works{
     line-height:2;
     text-align:left;
